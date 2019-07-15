@@ -11,6 +11,7 @@ Below is the screenshot of output of Task-1
 **Task-2**
 Add embedding layer to the model, did you experience any improvement?
 
+After adding the embedded layer the accuracy got slightly increased
 Below is the screenshot of output of Task-2
 ![](https://github.com/mandaaparna/Python/blob/master/ICP/ICP10/2.PNG?raw=true)
 
