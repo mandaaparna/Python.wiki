@@ -2,7 +2,7 @@
 ### Deep Learning ICP 3
 **Task-1**
 In the code provided there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run
-<br>
+
 We provided input dimensions as 2000 and changed the activation function to softmax as it is multiclass classification.
 Below is the screenshot of output of Task-1
 ![](https://github.com/mandaaparna/Python/blob/master/ICP/ICP10/1.PNG?raw=true)
