@@ -22,8 +22,7 @@ Below is the screenshot of output of Task-3
 
 **Bonus**
 
-Below is the screenshot of output of Bonus Question 1
 1.Plot the loss and accuracy using history object
 
-
+Below is the screenshot of output of Bonus Question 1
 ![](https://github.com/mandaaparna/Python/blob/master/ICP/ICP10/4.PNG?raw=true)
