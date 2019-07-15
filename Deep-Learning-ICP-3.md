@@ -13,7 +13,11 @@ Apply the code on 20_newsgroup data set
 ![](https://github.com/mandaaparna/Python/blob/master/ICP/ICP10/3.PNG?raw=true)
 
 **Bonus**
+
 1.Plot the loss and accuracy using history object
+
 2.Predict over one sample of data and check what will be the prediction for that
+
 3.Plot loss and accuracy in Tensorboard
+
 ![](https://github.com/mandaaparna/Python/blob/master/ICP/ICP10/4.PNG?raw=true)
