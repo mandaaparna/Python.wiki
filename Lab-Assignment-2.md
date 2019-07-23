@@ -40,10 +40,10 @@ Lohitha Yenugu: 43
 *Task-1:* Implement the LinearRegressio nwith any data set of your choice except the datasets being discussed in the class or source code. 
 1. Show the graph in TensorBoard.
 2. Plot the loss and then change the below parameter and report your view how the result changes in each case
-  * a.learning rate
-*   b.batch size
-*   c.optimizer
-*   d.activation function
+   *   learning rate
+   *   batch size
+   *   optimizer
+   *   activation function
 
 *Output:*
 
