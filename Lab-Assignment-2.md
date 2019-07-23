@@ -70,19 +70,8 @@ The various activation functions used are Sigmoid,Softmax.
 
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/2-1.jpeg)
 
-*Task-3:* Write a python program to create the following management systems. 
-
-1. Airline Booking Reservation System (e.g. classes Flight, Person, Employee, Passenger, etc.)
-
-*Prerequisites:* 
-
-a. Your code should show inheritance at least once. 
-
-b. Your code should have one super call 
-
-c. Use at least one private data member in your code. 
-
-d. Create instances of all classes and show the relationship between them
+*Task-3:* Implement the text classification with CNN model on Spam text classification dataset or Reuters dataset. 
+For this task we have used Spam Text Dataset. We have used 1D Convolutional Kernals, MaxPooling and dropped neurons using dropout to  overcome overfitting.
 
 *Code:*
 
