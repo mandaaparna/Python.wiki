@@ -45,6 +45,11 @@ Lohitha Yenugu: 43
    *   optimizer
    *   activation function
 
+
+
+For Linear Regression, we have used boston_housing dataset. The accuracy,loss graphs are shown in tensorboard for different values of learning rate, batch_size and  optimizers and activation functions.
+The various optimizers used are SGD, adam.
+The various activation functions used are Sigmoid,Softmax.
 *Output:*
 
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/1-1.jpeg)
