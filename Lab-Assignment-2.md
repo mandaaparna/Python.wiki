@@ -44,13 +44,14 @@ For Linear Regression, we have used boston_housing dataset. The accuracy,loss gr
 The various optimizers used are SGD, adam.
 The various activation functions used are Sigmoid,Softmax.
 
-*Code:*
 
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/4-1.PNG)
+*Code & Output:*
 
-*Output:*
+![](https://github.com/mandaaparna/Python/blob/master/Lab/Lab2/1.jpeg?raw=true)
 
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/1-1.jpeg)
+![](https://github.com/mandaaparna/Python/blob/master/Lab/Lab2/T1.jpeg?raw=true)
+
+![](https://github.com/mandaaparna/Python/blob/master/Lab/Lab2/T21.jpeg?raw=true)
 
 *Task-2:* Implement the Logistic Regression with any data set of your choice except the datasets being discussed in the class or source code. 
 1. Show the graph in TensorBoard
@@ -63,54 +64,32 @@ The various optimizers used are SGD, adam.
 The various activation functions used are Sigmoid,Softmax.
 
 
-*Output:*
+*Code & Output:*
 
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/2-1.jpeg)
+
+
+![](https://github.com/mandaaparna/Python/blob/master/Lab/Lab2/T22.jpeg?raw=true)
+
+![](https://github.com/mandaaparna/Python/blob/master/Lab/Lab2/T23.jpeg?raw=true)
 
 *Task-3:* Implement the text classification with CNN model on Spam text classification dataset or Reuters dataset. 
 
 For this task we have used Spam Text Dataset. We have used 1D Convolutional Kernals, MaxPooling and dropped neurons using dropout to  overcome overfitting.
 
-*Code:*
+*Code & Output:*
 
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/3-1.jpeg)
+![](https://github.com/mandaaparna/Python/blob/master/Lab/Lab2/3.jpeg?raw=true)
 
-*Output:*
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/3-2.jpeg)
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/3-3.jpeg)
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/3-4.jpeg)
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/3-5.jpeg)
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/3-6.jpeg)
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/3-7.jpeg)
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/3-8.jpeg)
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/3-9.jpeg)
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/3-10.jpeg)
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/3-11.jpeg)
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/3-12.jpeg)
 
 *Task-4:* Implement the text classification with LSTM modelon Spam text classification dataset or Reuters dataset.
 
 For this task we have used Spam Text Dataset. Data is tokenized and sequenced.Padding is applied to the sequenced data. LSTM model is applied to this data.If the output is zero the text is identified as not spam.If the output is 1 the text is identified as spam.
 
 
-*Code:*
+*Code & Output:*
 
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/4-1.PNG)
+![](https://github.com/mandaaparna/Python/blob/master/Lab/Lab2/4.jpeg?raw=true)
 
-*Output:*
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/4-2.PNG)
 
 *Task-5:* Compare the results of CNN and LSTM models, for the text classification and describe, which model is best for the text classification based on your results.
 
@@ -120,22 +99,20 @@ For text classification with LSTM model, accuracy is 99%
 
 The accuracy for LSTM model is higher compared to CNN model.As we are dropping the features recurrently in LSTM,the accuracy is higher. LSTM is slow for which it gives different accuracies for each time the text is given as input, where it trains for each continuous text data feed. So, LSTM model is better for text classification compared to CNN.
 
-**Observation:** For the iris dataset, SVM classifier gave a better result.
 
-*Code:*
+*Code & Output:*
 
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/5-1.PNG)
+![](https://github.com/mandaaparna/Python/blob/master/Lab/Lab2/5.jpeg?raw=true)
 
-*Output:*
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/5-2.PNG)
 
 *Task-6:*  Implement the image classification with CNN model, with a new dataset which is not used in the class.
 
 
-*Code:*
+*Code & Output:*
 
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/6-1.PNG)
+![](https://github.com/mandaaparna/Python/blob/master/Lab/Lab2/6.jpeg?raw=true)
+![](https://github.com/mandaaparna/Python/blob/master/Lab/Lab2/T61.jpeg?raw=true)
+![](https://github.com/mandaaparna/Python/blob/master/Lab/Lab2/T62.jpeg?raw=true)
 
 *Output:*
 
