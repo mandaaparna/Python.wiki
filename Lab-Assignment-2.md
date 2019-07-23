@@ -6,7 +6,7 @@ Aparna Manda: 23
 
 Lohitha Yenugu: 43
 
-*Youtube Link:* [Video Link](https://youtu.be/vuZ8n6RpbuM)
+*Youtube Link:* [Video Link](https://youtu.be/3fNkX-iiKBw)
 
 *Introduction:* This lab assignment focuses on Deep Learning. In this assignment, we implemented image classification with CNN, text classification with CNN and LSTM, Logistic Regression and Linear Regression.
 
