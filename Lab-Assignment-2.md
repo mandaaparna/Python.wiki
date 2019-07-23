@@ -50,11 +50,21 @@ Lohitha Yenugu: 43
 For Linear Regression, we have used boston_housing dataset. The accuracy,loss graphs are shown in tensorboard for different values of learning rate, batch_size and  optimizers and activation functions.
 The various optimizers used are SGD, adam.
 The various activation functions used are Sigmoid,Softmax.
+
 *Output:*
 
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/1-1.jpeg)
 
-*Task-2:* Given a string, find the longest substrings without repeating characters along with the length as a tuple.
+*Task-2:* Implement the Logistic Regression with any data set of your choice except the datasets being discussed in the class or source code. 
+1. Show the graph in TensorBoard
+2. Show the Loss in TensorBoard
+3. Use score=model.evaluate(x_text,y_test)and then print(‘test accuracy’, score[1])to print the accuracy
+4. Change three hyper parameter and report how the accuracy changes
+
+For Logistic Regression, we have used 'heart' dataset.The accuracy,loss graphs are shown in tensorboard for different values of learning rate, batch_size and  optimizers and activation functions.
+The various optimizers used are SGD, adam.
+The various activation functions used are Sigmoid,Softmax.
+
 
 *Output:*
 
