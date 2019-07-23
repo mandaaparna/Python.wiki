@@ -27,13 +27,6 @@ Lohitha Yenugu: 43
 4. Keras
 5. TensorBoard
 
-*Approaches/Methods:*
- 
-1. Numpy and pandas packages are imported for data cleaning.
-
-2.Performed EDA for all the machine learning tasks before building the model.
-
-3. Performed RMSE and R2 calculation for evaluating classification algorithms, Silhouette scores for evaluating clustering algorithms.
 
 *WorkFlow:*
 
@@ -50,6 +43,10 @@ Lohitha Yenugu: 43
 For Linear Regression, we have used boston_housing dataset. The accuracy,loss graphs are shown in tensorboard for different values of learning rate, batch_size and  optimizers and activation functions.
 The various optimizers used are SGD, adam.
 The various activation functions used are Sigmoid,Softmax.
+
+*Code:*
+
+![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/4-1.PNG)
 
 *Output:*
 
@@ -71,6 +68,7 @@ The various activation functions used are Sigmoid,Softmax.
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/2-1.jpeg)
 
 *Task-3:* Implement the text classification with CNN model on Spam text classification dataset or Reuters dataset. 
+
 For this task we have used Spam Text Dataset. We have used 1D Convolutional Kernals, MaxPooling and dropped neurons using dropout to  overcome overfitting.
 
 *Code:*
@@ -101,9 +99,10 @@ For this task we have used Spam Text Dataset. We have used 1D Convolutional Kern
 
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/3-12.jpeg)
 
-*Task-4:* Create Multiple Regression by choosing a dataset of your choice (again before evaluating, clean the data set with the EDA learned in the class). Evaluate the model using RMSE and R2 and also report if you saw any improvement before and after the EDA.
+*Task-4:* Implement the text classification with LSTM modelon Spam text classification dataset or Reuters dataset.
 
-**Observations:** After applying EDA(removing the null values and dropping non-correlated features), we saw that R2 value is increased slightly and RMSE valued is decreased. 
+For this task we have used Spam Text Dataset. Data is tokenized and sequenced.Padding is applied to the sequenced data. LSTM model is applied to this data.If the output is zero the text is identified as not spam.If the output is 1 the text is identified as spam.
+
 
 *Code:*
 
@@ -113,11 +112,13 @@ For this task we have used Spam Text Dataset. We have used 1D Convolutional Kern
 
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/4-2.PNG)
 
-*Task-5:* Pick any dataset from the dataset sheet in the class sheet or online which includes both numeric and non-numeric features. 
+*Task-5:* Compare the results of CNN and LSTM models, for the text classification and describe, which model is best for the text classification based on your results.
 
-a. Perform exploratory data analysis on the data set (like Handling null values, removing the features not correlated to the target class, encoding the categorical features, ...) 
+For text classification with CNN model, accuracy is 98%
 
-b. Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the chosen data set and report which classifier gives a better result.
+For text classification with LSTM model, accuracy is 99%
+
+The accuracy for LSTM model is higher compared to CNN model.As we are dropping the features recurrently in LSTM,the accuracy is higher. LSTM is slow for which it gives different accuracies for each time the text is given as input, where it trains for each continuous text data feed. So, LSTM model is better for text classification compared to CNN.
 
 **Observation:** For the iris dataset, SVM classifier gave a better result.
 
@@ -129,13 +130,8 @@ b. Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the
 
 ![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/5-2.PNG)
 
-*Task-6:* Choose any dataset of your choice. Apply K-means on the dataset and visualize the clusters using matplotlib or seaborn.
+*Task-6:*  Implement the image classification with CNN model, with a new dataset which is not used in the class.
 
-a. Report which K is the best using the elbow method.
-
-b. Evaluate with silhouette score or other scores relevant for unsupervised approaches (before applying clustering clean the data set with the EDA learned in the class)
-
-**Observations:** For the diamonds dataset, using the elbow method, the optimal K is taken as 3.    
 
 *Code:*
 
@@ -159,9 +155,7 @@ b. Evaluate with silhouette score or other scores relevant for unsupervised appr
 
 *Conclusion:*
 
-We have understood and implemented the above-mentioned concepts and created multiple regression and evaluated R2 and RMSE scores and classified trained models like Naive Baye's, SVM and KNN and applied K-means clustering and plotted them.
+We have understood and implemented the above-mentioned concepts.The loss and accuracy graphs are plotted in tensorboard. Linear Regression , Logistic Regression models are evaluated. Text Classification is implemented using CNN and LSTM models and the accuracies are compared. Image classification is implemented using CNN.
 
-Attachments area
-Preview YouTube video Python_Lab1
 
 
