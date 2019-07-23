@@ -111,24 +111,12 @@ The accuracy for LSTM model is higher compared to CNN model.As we are dropping t
 *Code & Output:*
 
 ![](https://github.com/mandaaparna/Python/blob/master/Lab/Lab2/6.jpeg?raw=true)
+
 ![](https://github.com/mandaaparna/Python/blob/master/Lab/Lab2/T61.jpeg?raw=true)
+
 ![](https://github.com/mandaaparna/Python/blob/master/Lab/Lab2/T62.jpeg?raw=true)
 
-*Output:*
 
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/6-2.PNG)
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/6-3.PNG)
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/6-4.PNG)
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/6-5.PNG)
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/6-6.PNG)
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/6-7.PNG)
-
-![](https://raw.githubusercontent.com/Lohithayenugu/Python-DL/master/Lab1/6-8.PNG)
 
 *Conclusion:*
 
