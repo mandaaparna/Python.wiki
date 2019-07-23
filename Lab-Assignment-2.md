@@ -66,7 +66,7 @@ The various activation functions used are Sigmoid,Softmax.
 
 *Code & Output:*
 
-
+![](https://github.com/mandaaparna/Python/blob/master/Lab/Lab2/2.jpeg?raw=true)
 
 ![](https://github.com/mandaaparna/Python/blob/master/Lab/Lab2/T22.jpeg?raw=true)
 
